@@ -1,1 +1,1 @@
-{"T0": 600, "beta": 0, "trail": 1.15, "lead": 0.9, "red_self": 0.75, "red_opp": 1.25, "stoppage1": 2.0, "stoppage2": 5.0, "window": 10, "g": 0.6, "scale": 1.05, "baski_isareti": 1}
+{"T0": 600, "beta": 0.4, "trail": 1.15, "lead": 0.9, "red_self": 0.75, "red_opp": 1.25, "stoppage1": 2.0, "stoppage2": 5.0, "window": 10, "g": 0.6, "scale": 1.0, "baski_isareti": 1}
